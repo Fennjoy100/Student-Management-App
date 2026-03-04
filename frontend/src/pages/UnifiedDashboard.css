@@ -1,0 +1,48 @@
+/* UnifiedDashboard.css */
+
+.unified-dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(0,0,0,0.05));
+  backdrop-filter: blur(12px);
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-start;
+  overflow-x: auto;
+}
+
+.tab-button {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.tab-button:hover {
+  background: rgba(255,255,255,0.3);
+  transform: translateY(-2px);
+}
+
+.tab-button.active {
+  background: var(--primary);
+  color: white;
+}
+
+.tab-content {
+  flex: 1;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.15);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
