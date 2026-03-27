@@ -82,6 +82,7 @@ The frontend is built with **React** and **Tailwind CSS**, the backend uses **No
 5. **Frontend Development** – Developed React components for dashboard, student management, attendance, and exams. Used Axios for API calls and React hooks for state.
 6. **Integration & Testing** – Tested API endpoints with Postman, performed unit and integration testing.
 7. **Deployment** – Deployed frontend to Vercel and backend to Render, with environment variables for MongoDB URI and JWT secret.
+   
    student-management-system/
 ├── frontend/
 │ ├── public/
